@@ -210,6 +210,11 @@ Want an email the day a firm you're targeting posts? [Set up alerts on BellAveGo
 - [Quant, Trading and Hedge Fund Jobs](../../../quant-trading-hedge-fund-jobs)
 - [Investment Banking Jobs](../../../investment-banking-jobs)
 - [Paralegal and Legal Jobs That Don't Require a JD](../../../paralegal-jobs-no-jd)
+- [New York Finance Jobs](../../../nyc-finance-jobs)
+- [Chicago Finance Jobs](../../../chicago-finance-jobs)
+- [Boston Finance Jobs](../../../boston-finance-jobs)
+- [Asset Management and Private Markets Jobs](../../../asset-management-jobs)
+- [Law Firm Attorney Jobs](../../../law-firm-attorney-jobs)
 
 ---
 Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships). Spotted a wrong tag? Open an issue.
