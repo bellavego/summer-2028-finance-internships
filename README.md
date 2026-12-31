@@ -2,11 +2,9 @@
 
 A list of summer 2028 finance internships for underclassmen, mainly current sophomores (class of 2029): investment banking, sales and trading, private equity, hedge funds, asset management, equity research and real estate. It starts with what closes first, then shows every employer, then every role.
 
-**220 jobs free to open, no account needed.** Click a title, then Apply on its page opens the original posting (it asks for your email the first time). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.top-search).
+**220 jobs free to open, no account needed.** Updated December 31, 2026, once a day, from employers' own career sites. Click a title, then Apply on its page opens the original posting (it asks for your email the first time). [Search and filter](https://www.bellavego.com/internships/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [Employers on this list (53)](#employers-on-this-list-53) · [Investment banking (184)](#investment-banking-184) · [Trading, hedge funds and quant (13)](#trading-hedge-funds-and-quant-13) · [Private equity, credit and venture (12)](#private-equity-credit-and-venture-12) · [Asset management and equity research (6)](#asset-management-and-equity-research-6) · [Real estate (5)](#real-estate-5) · [New in the last 3 days (13)](#new-in-the-last-3-days-13)
+**A free account gets new roles during their first 3 days, plus an email of roles that fit you:** [sign up with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.top-account). 13 on this list are that new today: [see the titles](#new-in-the-last-3-days-13).
 
 **Closing in the next 7 days (49 jobs)**
 
@@ -22,6 +20,8 @@ Jump to: [More closing dates](#more-closing-dates) · [Employers on this list (5
 - **Jan 5** · [2028 Private Equity Deal Summer Analyst - Dartmouth](https://www.bellavego.com/jobs/audax-group-2028-private-equity-deal-summer-analyst-dartmouth-80fa353?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.top-closing) · Audax Group · Boston, MA
 - [More closing dates](#more-closing-dates)
 
+Jump to: [Employers on this list (53)](#employers-on-this-list-53) · [Investment banking (184)](#investment-banking-184) · [Trading, hedge funds and quant (13)](#trading-hedge-funds-and-quant-13) · [Private equity, credit and venture (12)](#private-equity-credit-and-venture-12) · [Asset management and equity research (6)](#asset-management-and-equity-research-6) · [Real estate (5)](#real-estate-5) · [New in the last 3 days (13)](#new-in-the-last-3-days-13)
+
 **Newest free jobs**
 
 - [Summer Analyst (2028) - Investment Team](https://www.bellavego.com/jobs/capital-southwest-summer-analyst-2028-investment-team-d483387?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.top-free) · Capital Southwest · Dallas, TX · posted Dec 28
@@ -30,9 +30,7 @@ Jump to: [More closing dates](#more-closing-dates) · [Employers on this list (5
 - [Real Estate Intern, Acquisitions (NY-based, London Track) - Summer 2028](https://www.bellavego.com/jobs/sculptor-real-estate-intern-acquisitions-ny-based-london-track-summer-2028-8e44690?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.top-free) · Sculptor · New York, NY +1 · posted Dec 22
 - [2028 Investment Banking Summer Analyst Program Multiple Locations](https://www.bellavego.com/jobs/raymond-james-2028-investment-banking-summer-analyst-program-multiple-locations-62276e0?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.top-free) · Raymond James · New York, NY +8 · posted Dec 21
 
-**A free account opens 13 newer jobs now** (investment banking: 1; private equity, credit and venture: 8; real estate: 4), up to 3 days before they are free here: [see today's roles](https://www.bellavego.com/internships/2028-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.top-new) or [the titles below](#new-in-the-last-3-days-13). Sign in with Google, no card.
-
-**Closest lists:** [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [Summer 2028 Finance Internships in Chicago](https://github.com/bellavego/summer-2028-finance-internships-chicago) · [Summer 2028 Finance Internships in California](https://github.com/bellavego/summer-2028-finance-internships-california)
+**Closest lists:** [Summer 2028 Investment Banking Internships](https://github.com/bellavego/summer-2028-investment-banking-internships) · [Summer 2028 Finance Internships in New York](https://github.com/bellavego/summer-2028-finance-internships-nyc) · [Summer 2028 Finance Internships in Chicago](https://github.com/bellavego/summer-2028-finance-internships-chicago) · [Summer 2028 Finance Internships in California](https://github.com/bellavego/summer-2028-finance-internships-california) · [Finance and Law Internship Deadlines 2027](https://github.com/bellavego/finance-law-internship-deadlines-2027)
 
 **234 open postings from 54 employers on our board** (233 different jobs; some are posted once per office).
 
@@ -40,7 +38,7 @@ Jump to: [More closing dates](#more-closing-dates) · [Employers on this list (5
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-finance-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2028-finance-internships/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -413,4 +411,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2028-finance-internships/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2028-finance-internships/issues/new).
