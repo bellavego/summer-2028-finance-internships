@@ -6,6 +6,8 @@ A list of summer 2028 finance internships for underclassmen, mainly current soph
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.top-account).** Free account with Google, no card. You need it to apply, and it shows the 47 newest roles here now ([titles](#new-in-the-last-3-days-47)).
 
+**Posted since Dec 30: 47 summer 2028 programs at 9 employers.** Truist Securities (16), Morgan Stanley (10), Wells Fargo (6), Bank of America (5), CIBC (5), Nomura (2), Capital One (1), Graham Partners (1), SOLIC Capital (1). [Open them free with Google](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.top-opened).
+
 **Posted since Dec 22: 19 jobs**
 
 - [2028 Blackstone Real Estate Partners Summer Analyst](https://www.bellavego.com/jobs/blackstone-2028-blackstone-real-estate-partners-summer-analyst-57228c9?utm_source=github&utm_medium=list&utm_campaign=summer-2028-finance-internships&utm_content=summer-2028-finance-internships.top-free) · Blackstone · New York, NY · $110K yearly rate · posted Dec 29
